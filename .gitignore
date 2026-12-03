@@ -1,0 +1,13 @@
+﻿.env
+*.pkl
+*.xlsx
+*.png
+*BKP*
+lsnrctl*
+__pycache__/
+.ipynb_checkpoints/
+*.mp4
+Demo/
+Demo/
+*.mp4
+*.zip
